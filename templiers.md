@@ -63,3 +63,29 @@ label evtRien_Templiers_12:
     "Pardonne-nous nos offenses, comme nous pardonnons aussi à ceux qui nous ont offensés."
     "Et ne nous laisse pas entrer en tentation mais délivre-nous du Mal. Amen."
     jump fin_cycle
+
+label templiersDonEpeeSacree:
+    # Don d'une épée sacrée
+    play music saladinbesiegejerusalem noloop
+    "Pour votre dévotion chrétienne fervente et en signe que vos compétences au combat sont reconnues suffisantes, l'ordre vous affecte une épée sacrée bénie par un évèque. Nul doute qu'elle facilitera grandement vos miracles."
+    $ situation_.SetValCarac(templiers.Templiers.C_EPEE_SACREE, 1)
+    $ AjouterACarac(religion.Religion.C_MIRACLE, 1)
+    jump fin_cycle
+
+label templiersGrandeCeremonie:
+    play music tedonimum noloop
+    # "Grande cérémonie => A FAIRE transférer ça dans un fichier d'événements chrétiens
+    "Vous assistez aux offices de pâques. La cérémonie est si parfaite que vous en êtes très affecté, comme si vous étiez purifié de vos péchés."
+    if random.uniform(0, 1.0) < 0.2:
+        $ AjouterACarac(trait.Altruisme.NOM, 1)
+    if random.uniform(0, 1.0) < 0.2:
+        $ AjouterACarac(trait.Franchise.NOM, 1)
+    if random.uniform(0, 1.0) < 0.2:
+        $ AjouterACarac(trait.Sincerite.NOM, 1)
+    if random.uniform(0, 1.0) < 0.2:
+        $ RetirerACarac(trait.Ascetisme.NOM, 1)
+    if random.uniform(0, 1.0) < 0.2:
+        $ RetirerACarac(trait.Cupidite.NOM, 1)
+    if random.uniform(0, 1.0) < 0.2:
+        $ RetirerACarac(trait.Sexualite.NOM, 1)
+    jump fin_cycle
