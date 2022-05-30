@@ -8,4 +8,8 @@
 
 ## montée en expérience selon usage des caracs
 
+# Idées en vrac
+
 [Histoire des Templiers](templiers)
+
+[Histoire où les méchants sont transhumanites](méchants_transhumanistes)
