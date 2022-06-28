@@ -6,6 +6,6 @@
 
 # Idées en vrac
 
-[Histoire des Templiers](templiers)
+[Histoire/anecdotes/idées des Templiers](templiers)
 
 [Histoire où les méchants sont transhumanites](méchants_transhumanistes)
