@@ -12,6 +12,8 @@
 
 ## montée en expérience selon usage des caracs
 
+## Système plus automatisé de voyage. Chaque quartier a une liste de quartiers "destination" avec une durée associée et tout s'affiche automatiquement
+
 # [Histoire/anecdotes/idées des Templiers](templiers)
 
 # Idées en vrac
