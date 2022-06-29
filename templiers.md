@@ -1,3 +1,9 @@
+## Histoire principale
+
+* le problème législatif qui nécessite le soutien des autres coteries est que les templiers veulent faire interdire la numérisation des âmes que les achéronnais sont en train de mettre au point
+
+## Idées diverses
+
 ### Demande d'aide pour la demi journée pour un chantier
 
 Un templier en pénitence demande de l'aide pour un chantier manuel épuisant. 
