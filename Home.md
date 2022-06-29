@@ -12,8 +12,8 @@
 
 ## montée en expérience selon usage des caracs
 
-# Idées en vrac
+# [Histoire/anecdotes/idées des Templiers](templiers)
 
-[Histoire/anecdotes/idées des Templiers](templiers)
+# Idées en vrac
 
 [Histoire où les méchants sont transhumanites](méchants_transhumanistes)
