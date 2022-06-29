@@ -2,7 +2,9 @@
 
 # A faire
 
-Système de réputation dans chaque coterie : 
+* détourer : G:\boulot\RenPy\extremisLaVille\game\images\coteries\templiers\lambert.png
+
+## Système de réputation dans chaque coterie : 
  * y compris la notre (on y commence très haut)
  * la valeur de réputation de base de départ dépend des relations entre les coteries
 
