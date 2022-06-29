@@ -1,3 +1,26 @@
+### Traque d'un déchu
+
+Des frères templiers nous prennent à parti et nous poussent à les aider à chatier un ancien templier qui a renié ses voeux pour devenir un hédoniste. On appelle les traîtres des "déchus"
+
+Peut arriver n'importe où. Mais mieux vaut choisir un quartier spécifique pour faciliter la narration. Par exemple celui des hédonistes pour marquer la différence entre les voeux initiaux du déchu et sa nouvelle vie.
+
+Le joueur peut les suivre ou refuser mais si il refuse sa réputation chez les templiers baissera. 
+
+Si il accepte il pourra chosir de : 
+* juste monter la garde
+* tabasser le déchu
+* mutiler le déchu
+* tuer le déchu
+
+Si il ne le tue pas un des tepliers s'apprêtera à le faire le joueur pourra alors : 
+* ne rien faire
+* exiger de l'épargner
+* proposer de juste le mutiler
+* proposer de le tuer lui-même
+* tenter une ruse pour lui permettre de s'enfuir
+
+===> selon le niveau d'altruisme du joueur certaines otpions lui seront fermées.
+
 ### Caser des anecdotes basées là dessus :  
 
     scene bg repas
