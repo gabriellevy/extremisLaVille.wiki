@@ -1,6 +1,6 @@
 ### Traque d'un déchu
 
-Des frères templiers nous prennent à parti et nous poussent à les aider à chatier un ancien templier qui a renié ses voeux pour devenir un hédoniste. On appelle les traîtres des "déchus"
+Des frères templiers nous prennent à parti et nous poussent à les aider à chatier un ancien templier qui a renié ses voeux pour devenir un hédoniste. On appelle les traîtres des "déchus". Note : mettre en avant la manière dont les frères se reconnaissent par leur croix et une formule de politesse particulière.
 
 Peut arriver n'importe où. Mais mieux vaut choisir un quartier spécifique pour faciliter la narration. Par exemple celui des hédonistes pour marquer la différence entre les voeux initiaux du déchu et sa nouvelle vie.
 
