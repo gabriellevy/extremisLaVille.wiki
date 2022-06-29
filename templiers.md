@@ -6,6 +6,7 @@ Un templier en pénitence demande de l'aide pour un chantier manuel épuisant.
 
 * refuser deux fois = toute petite perte de réputation templiers => c'est justifié vu la mission à remplir
 
+=> événement répétable
 
 ### Rencontre d'un faux templier
 
