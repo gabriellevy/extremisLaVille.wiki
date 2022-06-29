@@ -1,3 +1,7 @@
+### Rencontre d'un faux templier
+
+Rencontre d'un homme qui a la croix rouge des templiers sur l'épaule mais se comporte de manière louche => essayer ou pas de le démasquer ?
+
 ### Traque d'un déchu
 
 Des frères templiers nous prennent à parti et nous poussent à les aider à chatier un ancien templier qui a renié ses voeux pour devenir un hédoniste. On appelle les traîtres des "déchus". Note : mettre en avant la manière dont les frères se reconnaissent par leur croix et une formule de politesse particulière.
