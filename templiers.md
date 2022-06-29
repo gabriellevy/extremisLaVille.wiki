@@ -1,3 +1,12 @@
+### Demande d'aide pour la demi journée pour un chantier
+
+Un templier en pénitence demande de l'aide pour un chantier manuel épuisant. 
+* refuser (car boulot à faire) : il insiste. Il parle au joueur d'expier sa négligence lors de la catastrophe de l'hopital.
+* accepter : bonus de réputation templier et pour la coterie où l'on bosse (laquelle?) mais 4 heures perdues + fatigué et éventuellement blessé
+
+* refuser deux fois = toute petite perte de réputation templiers => c'est justifié vu la mission à remplir
+
+
 ### Rencontre d'un faux templier
 
 Rencontre d'un homme qui a la croix rouge des templiers sur l'épaule mais se comporte de manière louche => essayer ou pas de le démasquer ?
